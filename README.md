@@ -10,7 +10,7 @@ Forked from ludeeus/action-shellcheck to get some updates in.
 on:
   push:
     branches:
-      - master
+      - main
 
 name: "Trigger: Push action"
 permissions: {}
@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Run ShellCheck
-        uses: BillWeiss/action-shellcheck@master
+        uses: BillWeiss/action-shellcheck@main
 ```
 
 ## ShellCheck options
@@ -39,7 +39,7 @@ example:
 ```yaml
     ...
     - name: Run ShellCheck
-      uses: BillWeiss/action-shellcheck@master
+      uses: BillWeiss/action-shellcheck@main
       env:
         SHELLCHECK_OPTS: -e SC2059 -e SC2034 -e SC1090
 ```
@@ -63,7 +63,7 @@ example:
 ```yaml
     ...
     - name: Run ShellCheck
-      uses: BillWeiss/action-shellcheck@master
+      uses: BillWeiss/action-shellcheck@main
       with:
         ignore_paths: >-
           ignoreme
@@ -80,7 +80,7 @@ example:
 ```yaml
     ...
     - name: Run ShellCheck
-      uses: BillWeiss/action-shellcheck@master
+      uses: BillWeiss/action-shellcheck@main
       with:
         ignore_paths: ./sample/directory/with/files/ignorable.sh **/ignoreme/test.sh
 ```
@@ -96,7 +96,7 @@ example:
 ```yaml
     ...
     - name: Run ShellCheck
-      uses: BillWeiss/action-shellcheck@master
+      uses: BillWeiss/action-shellcheck@main
       with:
         severity: error
 ```
@@ -109,7 +109,7 @@ all files at once:
 ```yaml
     ...
     - name: Run ShellCheck
-      uses: BillWeiss/action-shellcheck@master
+      uses: BillWeiss/action-shellcheck@main
       with:
         check_together: 'yes'
 ```
@@ -125,7 +125,7 @@ one of them, you can use the following configuration:
 ```yaml
    ...
    - name: Run ShellCheck
-     uses: BillWeiss/action-shellcheck@master
+     uses: BillWeiss/action-shellcheck@main
      with:
        scandir: './scripts'
 ```
@@ -137,7 +137,7 @@ If you need to scan for unusual files, you can use the `additional_files` key.
 ```yaml
    ...
    - name: Run ShellCheck
-     uses: BillWeiss/action-shellcheck@master
+     uses: BillWeiss/action-shellcheck@main
      with:
        additional_files: 'run finish'
 ```
@@ -152,7 +152,7 @@ Shellcheck can print output in these formats: `checkstyle`, `diff`, `gcc`, `json
 ```yaml
    ...
    - name: Run ShellCheck
-     uses: BillWeiss/action-shellcheck@master
+     uses: BillWeiss/action-shellcheck@main
      with:
        format: tty
 ```
@@ -164,7 +164,7 @@ If running the latest stable version of Shellcheck is not to your liking, you ca
 ```yaml
    ...
    - name: Run ShellCheck
-     uses: BillWeiss/action-shellcheck@master
+     uses: BillWeiss/action-shellcheck@main
      with:
        version: v0.9.0
 ```
