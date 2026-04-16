@@ -1,5 +1,5 @@
 name: "ShellCheck"
-author: "Ludeeus <hi@ludeeus.dev>"
+author: "BillWeiss <github@e.billweiss.net>"
 description: "GitHub action for ShellCheck."
 inputs:
   additional_files:
